@@ -1,12 +1,12 @@
 import React from 'react'
-import Logo from "../assets/img/biglogo.png"
+import Logo from "../assets/svg/Logo.svg"
 const Header = () => {
   return (
     <div>
         <header>
             <div className="container">
                 <nav className='navbar'>
-                    <nav>
+                    <nav className='navlogo'>
                        <img src={Logo} alt="" /> 
                     </nav>
 
@@ -21,6 +21,10 @@ const Header = () => {
 
                     <nav>
                         <button className='hrbtn'><a href="#">Request a demo</a></button>
+                    </nav>
+
+                    <nav className='menubar'>
+                        <i class="fa-solid fa-bars"></i>
                     </nav>
                 </nav>
             </div>

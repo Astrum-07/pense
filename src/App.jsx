@@ -8,6 +8,8 @@ import Savecase from './compere/Savecase'
 import Usejust from './compere/Usejust'
 import Product from './compere/Product'
 import Choose from './compere/Choose'
+import Wejust from './compere/Wejust'
+import Dowload from './compere/Dowload'
 
 const App = () => {
   return (
@@ -21,6 +23,8 @@ const App = () => {
       <Usejust/>
       <Product/>
       <Choose/>
+      <Wejust/>
+      <Dowload/>
     </div>
   )
 }
